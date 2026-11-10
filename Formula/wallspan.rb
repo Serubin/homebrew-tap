@@ -7,8 +7,8 @@
 class Wallspan < Formula
   desc "CLI for spanning one wallpaper across every display"
   homepage "https://github.com/Serubin/WallSpan"
-  url "https://github.com/Serubin/WallSpan/releases/download/v1.0.0/wallspan-1.0.0-universal.tar.gz"
-  sha256 "0ff3113293d9f89bdbcb766737e18c5d3d2f4d9bc11fe54d32895aae2c565258"
+  url "https://github.com/Serubin/WallSpan/releases/download/v1.0.1/wallspan-1.0.1-universal.tar.gz"
+  sha256 "2cd15f8e1c7ef8755930d2e092ff1ced077055308456d5bd6eb4cee426ba8229"
   license "GPL-3.0-or-later"
 
   # Builds the tip of main from source. CI's snapshot builds are upload-artifact uploads,
