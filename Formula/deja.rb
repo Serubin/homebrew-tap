@@ -5,13 +5,13 @@
 class Deja < Formula
   desc "Predictive inline shell autosuggestions for zsh (canary builds)"
   homepage "https://github.com/Serubin/deja"
-  version "0.4.2-canary.7"
+  version "0.4.3-canary.8"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Serubin/deja/releases/download/0.4.2-canary.7/deja_0.4.2-canary.7_darwin_amd64.tar.gz"
-      sha256 "7f01546c4113c7f29fe8d7ca4b377aea37ff63747b7a74f102fed4cc028bd830"
+      url "https://github.com/Serubin/deja/releases/download/0.4.3-canary.8/deja_0.4.3-canary.8_darwin_amd64.tar.gz"
+      sha256 "204514ec7ba1c8f4d6bc180caea71ef0214ea6d176ffa9dfa5721dcf5b5b9662"
 
       define_method(:install) do
         if build.head?
@@ -34,8 +34,8 @@ class Deja < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Serubin/deja/releases/download/0.4.2-canary.7/deja_0.4.2-canary.7_darwin_arm64.tar.gz"
-      sha256 "922e2b40bfade0231344a3b3958253dcd03c3afc1af642ab1a779e61fa4cb671"
+      url "https://github.com/Serubin/deja/releases/download/0.4.3-canary.8/deja_0.4.3-canary.8_darwin_arm64.tar.gz"
+      sha256 "9f2149fb2991eb204b9b58c1456205c14c8aa6e3c19dbd4335e932e8ef3604a5"
 
       define_method(:install) do
         if build.head?
@@ -61,8 +61,8 @@ class Deja < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Serubin/deja/releases/download/0.4.2-canary.7/deja_0.4.2-canary.7_linux_amd64.tar.gz"
-      sha256 "e9ed600bcd644c9f19c2253d7240a32ba0a268453461f30e6709c4bbb4a65a7d"
+      url "https://github.com/Serubin/deja/releases/download/0.4.3-canary.8/deja_0.4.3-canary.8_linux_amd64.tar.gz"
+      sha256 "d67b1a651f81a1b05dfe0ff93df87c3268ed3642966dcd7f87de96390b4fda30"
       define_method(:install) do
         if build.head?
           revision = Utils.git_head(safe: true) || "unknown"
@@ -84,8 +84,8 @@ class Deja < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Serubin/deja/releases/download/0.4.2-canary.7/deja_0.4.2-canary.7_linux_arm64.tar.gz"
-      sha256 "334299b8693fbd0e47f525c1f69f102c1e52f8ef12b0cee82c116dd74edfcb2f"
+      url "https://github.com/Serubin/deja/releases/download/0.4.3-canary.8/deja_0.4.3-canary.8_linux_arm64.tar.gz"
+      sha256 "d7a0b2fa082c54aecee81bc808a8c9322421886bc0ae5697bed2e6f848c5f57e"
       define_method(:install) do
         if build.head?
           revision = Utils.git_head(safe: true) || "unknown"
@@ -130,7 +130,7 @@ class Deja < Formula
   def caveats
     <<~EOS
       This is the canary build — a prebuilt binary from the tip of the `canary`
-      branch as of 0.4.2-canary.7, ahead of the released `deja`. Use
+      branch as of 0.4.3-canary.8, ahead of the released `deja`. Use
       `brew install --HEAD serubin/tap/deja` to build the branch tip
       from source instead.
 
