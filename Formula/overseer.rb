@@ -4,16 +4,16 @@
 class Overseer < Formula
   desc "Coordinate Claude workers on top of Orca"
   homepage "https://github.com/Serubin/overseer"
-  version "2026.12.5"
+  version "2026.12.22"
   license "GPL-3.0-or-later"
 
   on_arm do
-    url "https://github.com/Serubin/overseer/releases/download/v2026.12.5/sr-2026.12.5-aarch64-apple-darwin.tar.gz"
-    sha256 "de1615628cc4536b3a98fceb2b3bb301767ec0e84006f2e604adb82635c676f8"
+    url "https://github.com/Serubin/overseer/releases/download/v2026.12.22/sr-2026.12.22-aarch64-apple-darwin.tar.gz"
+    sha256 "e4b444e11b862db3340c94a202a0ca10febbe9c55ba27c1ad1f85fba1712e63d"
   end
   on_intel do
-    url "https://github.com/Serubin/overseer/releases/download/v2026.12.5/sr-2026.12.5-x86_64-apple-darwin.tar.gz"
-    sha256 "b46fcbfb1acc813d1282a3397487eefa7a9fb39ec39cb31ec8c8fb1261f8c995"
+    url "https://github.com/Serubin/overseer/releases/download/v2026.12.22/sr-2026.12.22-x86_64-apple-darwin.tar.gz"
+    sha256 "ca8fa076333be9aebb9c5e26d5b0537d9ce2d2989a25290a345c86031076ce16"
   end
 
   head do
