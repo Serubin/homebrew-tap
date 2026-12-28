@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "wallspan" do
-  version "1.0.1"
-  sha256 "2e8277d83c79096708dc0d5c6a6181fd65e1ca7b915d95cdb9ecedfb544d6cd2"
+  version "1.0.2"
+  sha256 "9f2530ae7389f6a13f4e050cdceddd99c26f1a1016647324ae0c0d29c04b55ae"
 
   url "https://github.com/Serubin/WallSpan/releases/download/v#{version}/Wallspan-#{version}.zip"
   name "Wallspan"
